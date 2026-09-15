@@ -1,2 +1,2 @@
 # FII-NX1Intl-Rebecca-Sandrugu
-CNN Model that classify plant leaves as either healthy or diseased to help farmers. 
+This program uses images of plant leaves from two files, “healthy” and “not healthy,” to train a convolutional neural network (CNN) to recognize plant health. The model splits the images into training and testing data, learns patterns from the training images, and then predicts whether new leaf images are healthy or not healthy. The goal is to eventually allow farmers to scan plant leaves and detect unhealthy plants early, helping reduce crop loss and support food production.
